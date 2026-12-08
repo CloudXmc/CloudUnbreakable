@@ -1,0 +1,12 @@
+package com.cloudxmc.unbreakable.lib.placeholder;
+
+import org.bukkit.plugin.PluginManager;
+
+/** 可选适配骨架。注册扩展前检查插件，并将 PAPI API 声明为 provided。 */
+public final class PlaceholderApiHook {
+    public boolean isAvailable(PluginManager plugins) {
+        return plugins.isPluginEnabled("PlaceholderAPI");
+    }
+    // 扩展仅输出已发布的快照；如要读取玩家状态，必须由所属实体上下文调用。
+    // onDisable 显式 unregister 扩展并释放服务引用。
+}

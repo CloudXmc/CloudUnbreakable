@@ -1,0 +1,11 @@
+package com.cloudxmc.unbreakable.lib.vault;
+
+import org.bukkit.plugin.PluginManager;
+
+/** 可选适配骨架。真正加入经济功能时再导入 Vault provided API。 */
+public final class VaultHook {
+    public boolean isAvailable(PluginManager plugins) {
+        return plugins.isPluginEnabled("Vault");
+    }
+    // 启用时通过 ServicesManager 取得提供者；停用时释放引用，不能缓存 Player。
+}

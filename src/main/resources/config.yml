@@ -1,0 +1,23 @@
+# 总开关：true 启用，false 关闭；关闭后所有玩家正常消耗耐久。
+enabled: true
+# 提示消息：所有值均为 MiniMessage 字符串，支持 RGB 与多色渐变。
+# 请使用 <red>、<#55ffff> 等标签，不使用 &a 这类传统颜色代码。
+messages:
+  # 已启动日志：{version} 是插件版本；{platform} 是 Folia 或 Bukkit/Paper。
+  enabled: '<gradient:#55ffff:#55ff55>CloudUnbreakable {version} 已启用</gradient> <gray>({platform})</gray>'
+  # 已停用日志：任意 MiniMessage 文本。
+  disabled: '<gray>CloudUnbreakable 已停用，任务和监听器已清理。</gray>'
+  # 用法提示：任意 MiniMessage 文本。
+  usage: '<yellow>用法：/clouddurability reload</yellow>'
+  # 无权限提示：需要 cloud.admin 才能执行管理指令。
+  no-permission: '<red>你没有 cloud.admin 权限。</red>'
+  # 重载成功提示：重载配置后立即对后续耐久事件生效。
+  reloaded: '<green>配置已重载。</green>'
+  # 重载繁忙提示：同时只允许一次重载，避免并行读取和覆盖。
+  reload-busy: '<yellow>配置正在重载，请稍后再试。</yellow>'
+  # 重载失败提示：旧配置继续有效；具体错误另外记录到控制台。
+  reload-failed: '<red>配置重载失败，已保留旧配置，请查看控制台。</red>'
+  # 配置错误日志：{error} 是已转义的错误说明。
+  configuration-error: '<red>配置读取失败：{error}</red>'
+  # 依赖缺失日志：正常 Folia 1.21.11 应已提供或由 libraries 下载文本库。
+  dependency-missing: '<red>文本依赖缺失，请检查服务器库下载网络与 Java 版本，插件已停用。</red>'
